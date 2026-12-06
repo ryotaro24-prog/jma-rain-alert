@@ -14,7 +14,7 @@ FEEDS = [
 
 STATE_FILE = "seen_ids.json"
 JST = timezone(timedelta(hours=9))
-MAX_AGE_MINUTES = 30
+MAX_AGE_MINUTES = 1440
 
 
 def fetch(url):
